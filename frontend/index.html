@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f8f2">
+  <meta name="description" content="Official information and public services for Barangay Riverside, Municipality of Tambulig, Zamboanga del Sur.">
+  <title>Barangay Riverside | Tambulig, Zamboanga del Sur</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/mark.svg">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="topline">
+    <div class="container topline-inner">
+      <span><span class="live-dot"></span> Official information portal</span>
+      <span>Tambulig, Zamboanga del Sur, Philippines</span>
+      <a href="#emergency">Emergency information <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="Barangay Riverside home">
+        <img src="assets/images/mark.svg" alt="" width="48" height="48">
+        <span class="brand-copy"><strong>Barangay Riverside</strong><small>Municipality of Tambulig</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="sr-only">Toggle navigation</span><span></span><span></span><span></span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="#about">Our barangay</a>
+        <a href="#services">Services</a>
+        <a href="#updates">News &amp; events</a>
+        <a href="#transparency">Transparency</a>
+        <a href="#location">Find us</a>
+        <a class="nav-cta" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="hero-shape hero-shape-one"></div>
+      <div class="hero-shape hero-shape-two"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow"><span class="eyebrow-line"></span> Your community. Your home.</div>
+          <h1>Welcome to<br><span>Barangay Riverside.</span></h1>
+          <p class="hero-lede">A connected, caring community in Tambulig. Find local services, community updates, and the information you need—all in one place.</p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#services">Explore barangay services <span aria-hidden="true">→</span></a>
+            <a class="text-link" href="#about">Get to know us <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-note"><span class="note-icon" aria-hidden="true">✳</span> Here to serve every resident, every day.</div>
+        </div>
+        <div class="hero-art" aria-label="Illustration of the Riverside community">
+          <div class="sun"></div>
+          <div class="art-label"><span class="label-pin" aria-hidden="true">⌖</span><span><strong>Riverside</strong><small>Tambulig, Zamboanga del Sur</small></span></div>
+          <div class="land land-back"></div><div class="land land-mid"></div><div class="land land-front"></div>
+          <div class="river"></div>
+          <div class="house house-one"><i></i><b></b></div>
+          <div class="house house-two"><i></i><b></b></div>
+          <div class="house house-three"><i></i><b></b></div>
+          <div class="tree tree-one"><i></i><b></b></div><div class="tree tree-two"><i></i><b></b></div>
+          <div class="tree tree-three"><i></i><b></b></div>
+          <div class="art-caption"><span class="caption-mark">✳</span><span>Rooted in community<br><strong>Growing together.</strong></span></div>
+        </div>
+      </div>
+      <div class="container hero-bottom">
+        <span>Find what you need</span>
+        <a href="#updates"><span class="quick-icon">◷</span> Latest announcements <span class="arrow">↗</span></a>
+        <a href="#officials"><span class="quick-icon">♙</span> Meet your officials <span class="arrow">↗</span></a>
+        <a href="#documents"><span class="quick-icon">▤</span> Public documents <span class="arrow">↗</span></a>
+      </div>
+    </section>
+
+    <section class="updates section-pad" id="updates">
+      <div class="container">
+        <div class="section-heading heading-row">
+          <div><p class="eyebrow"><span class="eyebrow-line"></span> From around the barangay</p><h2>What’s happening<span class="accent-dot">.</span></h2></div>
+          <a class="text-link" href="#calendar">View community calendar <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="updates-grid">
+          <article class="feature-story">
+            <div class="feature-visual">
+              <span class="story-pill">COMMUNITY NOTICE</span>
+              <div class="notice-art"><div class="notice-sun"></div><div class="notice-hill"></div><div class="notice-hill second"></div><div class="notice-board"><span>RIVERSIDE</span><strong>Stronger<br>together.</strong><i>Community · Care · Progress</i></div></div>
+              <span class="visual-caption">Community first, always.</span>
+            </div>
+            <div class="feature-copy"><div class="story-meta"><span>PUBLIC INFORMATION</span><span>•</span><span>ONGOING</span></div>
+              <h3>Stay connected with your barangay</h3>
+              <p>Check this page for official announcements, public advisories, and updates from Barangay Riverside. Information will be posted here as it becomes available.</p>
+              <a class="inline-link" href="#contact">Have a question? Contact the barangay <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <div class="side-stories">
+            <article class="side-story"><div class="story-date"><strong>INFO</strong><span>DESK</span></div><div><span class="category">BARANGAY SERVICES</span><h3>Need a barangay certificate or clearance?</h3><p>Visit the Barangay Hall to confirm requirements and office hours before your visit.</p><a class="inline-link" href="#services">See service information <span aria-hidden="true">→</span></a></div></article>
+            <article class="side-story"><div class="story-date green-date"><strong>BE</strong><span>READY</span></div><div><span class="category">SAFETY &amp; PREPAREDNESS</span><h3>Know where to find emergency updates</h3><p>Keep emergency contacts close and follow verified local advisories during severe weather.</p><a class="inline-link" href="#emergency">Preparedness information <span aria-hidden="true">→</span></a></div></article>
+            <div class="notice-foot"><span class="notice-star">✳</span><p>Official updates are shared through barangay channels.<br><strong>Check back for new announcements.</strong></p><span class="notice-arrow">↗</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services section-pad" id="services">
+      <div class="container">
+        <div class="section-heading heading-row">
+          <div><p class="eyebrow"><span class="eyebrow-line"></span> Here when you need us</p><h2>How can we help<span class="accent-dot">?</span></h2></div>
+          <p class="heading-aside">Find information on common barangay services and community support. Confirm the latest requirements directly with the Barangay Hall.</p>
+        </div>
+        <div class="service-grid">
+          <a class="service-card" href="#documents"><span class="service-icon icon-blue">▤</span><span class="service-label">DOCUMENTS &amp; CERTIFICATES</span><h3>Get a barangay document</h3><p>Learn where to request certificates, clearances, and other public records.</p><span class="card-arrow">↗</span></a>
+          <a class="service-card" href="#programs"><span class="service-icon icon-yellow">♡</span><span class="service-label">COMMUNITY SUPPORT</span><h3>Find local programs</h3><p>Explore health, social welfare, livelihood, and community initiatives.</p><span class="card-arrow">↗</span></a>
+          <a class="service-card" id="business" href="#contact"><span class="service-icon icon-coral">⌂</span><span class="service-label">RESIDENTS &amp; BUSINESS</span><h3>Start with the right info</h3><p>Ask about barangay-level requirements for residents and local businesses.</p><span class="card-arrow">↗</span></a>
+          <a class="service-card" href="#feedback"><span class="service-icon icon-green">✳</span><span class="service-label">YOUR VOICE MATTERS</span><h3>Share feedback or ask</h3><p>Send a question, suggestion, or concern to the barangay information desk.</p><span class="card-arrow">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="about section-pad" id="about">
+      <div class="container about-grid">
+        <div class="about-art">
+          <div class="about-stamp"><span>COMMUNITY</span><strong>✳</strong><span>RIVERSIDE</span></div>
+          <div class="about-quote">“A good place<br>to call <em>home.</em>”</div>
+          <div class="about-sun"></div><div class="about-hill hill-one"></div><div class="about-hill hill-two"></div><div class="about-river"></div>
+          <div class="about-home"><i></i><b></b></div><div class="about-tree tree-four"><i></i><b></b></div><div class="about-tree tree-five"><i></i><b></b></div>
+          <span class="art-footnote">TAMBULIG · ZAMBOANGA DEL SUR</span>
+        </div>
+        <div class="about-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> A little about us</p><h2>Small place.<br><span>Big heart.</span></h2>
+          <p class="about-lede">Barangay Riverside is part of the Municipality of Tambulig, in the province of Zamboanga del Sur. This is your place to learn about our community, find local information, and stay connected with barangay services.</p>
+          <p>We’re building a more accessible way for residents, visitors, and community partners to find the information they need. The stories, people, and history of Riverside are best told by the community itself.</p>
+          <div class="history-note" id="history"><span>OUR HISTORY</span><strong>Every community has a story.</strong><p>We’re gathering Riverside’s history from residents and barangay records so it can be shared accurately here.</p></div>
+          <a class="button button-outline" href="#community">Explore our community <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="principles" id="vision">
+      <div class="container principles-inner">
+        <div class="principles-intro"><p class="eyebrow light-eyebrow"><span class="eyebrow-line"></span> What guides us</p><h2>Moving forward,<br><em>together.</em></h2><p>Our shared vision and mission help shape a community that is inclusive, prepared, and full of opportunity.</p></div>
+        <div class="principle-card"><span class="principle-num">01 / OUR VISION</span><span class="principle-symbol">◎</span><h3>A community where everyone belongs.</h3><p>A peaceful, healthy, and progressive Barangay Riverside built through shared care and active participation.</p></div>
+        <div class="principle-card"><span class="principle-num">02 / OUR MISSION</span><span class="principle-symbol">↗</span><h3>Listen well. Serve with care.</h3><p>To bring responsive public service closer to residents through transparency, collaboration, and responsible leadership.</p></div>
+        <div class="principle-card"><span class="principle-num">03 / OUR GOALS</span><span class="principle-symbol">✳</span><h3>Make progress a shared effort.</h3><p>Keep information accessible, encourage community participation, and support a safe and inclusive barangay.</p></div>
+      </div>
+    </section>
+
+    <section class="people section-pad" id="officials">
+      <div class="container">
+        <div class="section-heading heading-row">
+          <div><p class="eyebrow"><span class="eyebrow-line"></span> Here to serve</p><h2>Your barangay team<span class="accent-dot">.</span></h2></div>
+          <p class="heading-aside">Official names and office contacts will be published after confirmation by the Barangay Hall.</p>
+        </div>
+        <div class="officials-grid">
+          <article class="official-card official-feature"><div class="official-avatar avatar-blue"><span>✳</span></div><span class="service-label">PUNONG BARANGAY</span><h3>Name to be confirmed</h3><p>Barangay Chairperson</p><span class="official-note">Contact the Barangay Hall for current office details.</span></article>
+          <article class="official-card"><div class="official-avatar avatar-yellow"><span>⌂</span></div><span class="service-label">BARANGAY COUNCIL</span><h3>Sangguniang Barangay</h3><p>Barangay Council Members</p><a href="#contact" class="inline-link">Ask for the current directory <span aria-hidden="true">→</span></a></article>
+          <article class="official-card"><div class="official-avatar avatar-green"><span>▤</span></div><span class="service-label">BARANGAY OFFICE</span><h3>Office Directory</h3><p>Personnel &amp; service contacts</p><a href="#contact" class="inline-link">Get in touch with the office <span aria-hidden="true">→</span></a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects section-pad" id="programs">
+      <div class="container">
+        <div class="section-heading heading-row">
+          <div><p class="eyebrow"><span class="eyebrow-line"></span> Growing in good ways</p><h2>Community in action<span class="accent-dot">.</span></h2></div>
+          <a class="text-link" href="#community">Discover community life <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="project-grid">
+          <article class="project-card project-health"><div class="project-top"><span class="project-icon">✳</span><span class="project-tag">HEALTH &amp; WELLNESS</span></div><div><span class="project-kicker">COMMUNITY PROGRAM</span><h3>Health services<br>for every family.</h3><p>Ask the Barangay Hall or local health worker about current schedules, services, and health advisories.</p><a href="#contact" class="project-link">Ask about health services <span>↗</span></a></div><div class="project-decoration health-deco">✳</div></article>
+          <article class="project-card project-livelihood"><div class="project-top"><span class="project-icon">↗</span><span class="project-tag">LIVELIHOOD &amp; SKILLS</span></div><div><span class="project-kicker">COMMUNITY OPPORTUNITY</span><h3>Building skills.<br>Creating opportunity.</h3><p>Get in touch to learn about local livelihood support, skills activities, and community resources.</p><a href="#contact" class="project-link">Ask about local programs <span>↗</span></a></div><div class="project-decoration leaf-deco">⌁</div></article>
+          <article class="project-card project-youth"><div class="project-top"><span class="project-icon">♡</span><span class="project-tag">YOUTH &amp; COMMUNITY</span></div><div><span class="project-kicker">A PLACE TO PARTICIPATE</span><h3>Good things happen<br>when we join in.</h3><p>Find out about community activities and ways for residents to participate in local life.</p><a href="#calendar" class="project-link">Check community activities <span>↗</span></a></div><div class="project-decoration youth-deco">✦</div></article>
+        </div>
+        <p class="content-note"><span>ⓘ</span> Program names, schedules, and availability are subject to confirmation by the barangay office.</p>
+      </div>
+    </section>
+
+    <section class="calendar section-pad" id="calendar">
+      <div class="container calendar-grid">
+        <div><p class="eyebrow"><span class="eyebrow-line"></span> Save a little time for community</p><h2>Good things<br>are <span>on the way.</span></h2><p class="calendar-copy">The barangay calendar is being prepared. Check back here for community meetings, activities, public consultations, and important dates.</p><a class="text-link" href="#updates">See the latest information <span aria-hidden="true">→</span></a></div>
+        <div class="calendar-card"><div class="calendar-card-head"><span>COMMUNITY CALENDAR</span><span class="calendar-mark">✳</span></div><div class="calendar-placeholder"><div class="calendar-ring"><span>◷</span></div><h3>Coming up in Riverside</h3><p>Upcoming activities will be shared here once dates are confirmed by the barangay.</p><div class="calendar-line"></div><div class="calendar-line short"></div><span class="calendar-foot">CHECK BACK FOR UPDATES</span></div></div>
+      </div>
+    </section>
+
+    <section class="docs section-pad" id="documents">
+      <div class="container">
+        <div class="section-heading heading-row">
+          <div><p class="eyebrow"><span class="eyebrow-line"></span> Open information</p><h2>Public documents<span class="accent-dot">.</span></h2></div>
+          <span class="coming-soon"><span></span> DOCUMENT LIBRARY IN PROGRESS</span>
+        </div>
+        <div class="docs-list">
+          <a class="doc-row" href="#contact"><span class="doc-icon">▤</span><span class="doc-name"><strong>Barangay ordinances &amp; resolutions</strong><small>Local policies and legislative records</small></span><span class="doc-status">REQUEST FROM OFFICE</span><span class="doc-arrow">↗</span></a>
+          <a class="doc-row" href="#transparency"><span class="doc-icon doc-icon-green">◫</span><span class="doc-name"><strong>Transparency &amp; public reports</strong><small>Public disclosures, plans, and reports</small></span><span class="doc-status">DOCUMENTS COMING SOON</span><span class="doc-arrow">↗</span></a>
+          <a class="doc-row" href="#contact"><span class="doc-icon doc-icon-yellow">▧</span><span class="doc-name"><strong>Forms &amp; service requirements</strong><small>Common barangay forms and checklists</small></span><span class="doc-status">REQUEST FROM OFFICE</span><span class="doc-arrow">↗</span></a>
+        </div>
+        <div class="docs-note"><span>✳</span><p>Need a record today? Contact the Barangay Hall for copies and access requirements.</p><a href="#contact">Contact the office <span>→</span></a></div>
+      </div>
+    </section>
+
+    <section class="transparency section-pad" id="transparency">
+      <div class="container transparency-grid">
+        <div><p class="eyebrow light-eyebrow"><span class="eyebrow-line"></span> Accountable by design</p><h2>Public service<br>is <em>open service.</em></h2><p class="transparency-lede">We believe residents should be able to find the information that helps them understand local programs, plans, and public spending.</p><a class="button button-light" href="#documents">Explore public information <span>→</span></a></div>
+        <div class="transparency-panel"><div class="panel-top"><span>PUBLIC INFORMATION DESK</span><span>↗</span></div><div class="panel-mark">◫</div><h3>Looking for a public record?</h3><p>Documents not yet available online can be requested directly from the Barangay Hall, subject to applicable access and privacy rules.</p><a href="#contact">Ask how to request a document <span>→</span></a><div class="panel-footer"><span>PUBLIC ACCESS</span><span>COMMUNITY FIRST</span><span>RIVERSIDE ✳</span></div></div>
+      </div>
+    </section>
+
+    <section class="community section-pad" id="community">
+      <div class="container community-grid">
+        <div class="community-photo" aria-label="Illustration of neighbors gathering"><div class="gathering-sun"></div><div class="gathering-hill"></div><div class="gathering-hill hill-back"></div><div class="people-figure figure-one"></div><div class="people-figure figure-two"></div><div class="people-figure figure-three"></div><div class="community-bubble">good<br>neighbors<br><strong>✳</strong></div><span class="community-photo-caption">Better, together.</span></div>
+        <div class="community-copy"><p class="eyebrow"><span class="eyebrow-line"></span> People make a place</p><h2>This is<br><span>our Riverside.</span></h2><p class="community-lede">From everyday acts of care to shared celebrations, community is what makes a barangay feel like home.</p><p>Students, families, local businesses, community groups, and visitors all have a place here. This site is one more way to find information, join the conversation, and take part.</p><a class="button button-outline" href="#feedback">Share your perspective <span>→</span></a></div>
+      </div>
+    </section>
+
+    <section class="emergency section-pad" id="emergency">
+      <div class="container emergency-inner">
+        <div class="emergency-icon">!</div><div class="emergency-copy"><span class="emergency-label">SAFETY FIRST · EMERGENCY INFORMATION</span><h2>When it matters,<br>know where to turn.</h2><p>For immediate life-threatening emergencies in the Philippines, call <a href="tel:911">911</a>. Keep essential medicines and important documents ready, follow verified barangay and municipal advisories, and confirm evacuation guidance with local authorities.</p></div>
+        <div class="emergency-info"><div><span>LOCAL BARANGAY CONTACT</span><strong>Confirm with Barangay Hall</strong></div><div><span>NATIONAL EMERGENCY HOTLINE</span><a class="emergency-call" href="tel:911">911 <span>↗</span></a></div><a class="emergency-link" href="#contact">Local emergency contact details <span>→</span></a></div>
+      </div>
+    </section>
+
+    <section class="location section-pad" id="location">
+      <div class="container">
+        <div class="section-heading heading-row">
+          <div><p class="eyebrow"><span class="eyebrow-line"></span> Find your way</p><h2>Explore Riverside<span class="accent-dot">.</span></h2></div>
+          <p class="heading-aside">Pan and zoom to explore Tambulig. The map marks a nearby reference point, not a confirmed Barangay Hall address.</p>
+        </div>
+        <div class="location-grid">
+          <div class="map-frame">
+            <div id="barangay-map" role="region" aria-label="Interactive map near Barangay Riverside, Tambulig">
+              <p class="map-fallback">Loading the interactive map…</p>
+            </div>
+            <p class="map-attribution-note">Map data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap contributors</a>.</p>
+          </div>
+          <aside class="location-card">
+            <span class="location-card-label"><span class="location-dot"></span> NEARBY MAP REFERENCE</span>
+            <div class="location-symbol" aria-hidden="true">⌖</div>
+            <h3>Riverside Elementary School</h3>
+            <p>Marcos Street, Poblacion, Tambulig, Zamboanga del Sur</p>
+            <div class="location-divider"></div>
+            <p class="location-disclaimer">This mapped landmark is provided for orientation only. The exact Barangay Riverside Hall location has not been confirmed.</p>
+            <a class="button button-outline" href="https://www.openstreetmap.org/?mlat=8.071943&mlon=123.5368498#map=16/8.071943/123.53685" target="_blank" rel="noopener noreferrer">Open in OpenStreetMap <span aria-hidden="true">↗</span></a>
+            <a class="location-contact" href="#contact">Ask the Barangay Hall for directions <span aria-hidden="true">→</span></a>
+          </aside>
+        </div>
+        <p class="map-status" id="map-status" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="contact section-pad" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy"><p class="eyebrow"><span class="eyebrow-line"></span> We’re listening</p><h2>Let’s talk,<br><span>Riverside.</span></h2><p class="contact-lede">Have a question, need help finding a service, or want to share an idea? Reach the Barangay Hall or leave us a message.</p>
+          <div class="contact-details"><div class="contact-detail"><span class="detail-symbol">⌖</span><span><strong>Visit the Barangay Hall</strong><small>Barangay Riverside, Tambulig,<br>Zamboanga del Sur, Philippines</small></span></div><div class="contact-detail"><span class="detail-symbol">◷</span><span><strong>Office hours</strong><small>Contact the Barangay Hall to confirm<br>current office hours.</small></span></div><div class="contact-detail"><span class="detail-symbol">✉</span><span><strong>Phone &amp; email</strong><small>Official contact details to be confirmed<br>by the barangay office.</small></span></div></div>
+          <a class="social-link" href="#contact" aria-label="Official Facebook page details to be confirmed"><span class="social-f">f</span><span><strong>Find us on Facebook</strong><small>Official page link to be confirmed</small></span><span class="social-arrow">↗</span></a>
+        </div>
+        <div class="feedback-card" id="feedback"><div class="form-heading"><span class="form-mark">✳</span><div><span>YOUR VOICE MATTERS</span><h3>Send us a message</h3></div></div>
+          <form id="feedback-form">
+            <label for="name">Your name</label><input id="name" name="name" type="text" autocomplete="name" maxlength="100" placeholder="How should we address you?" required>
+            <label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" maxlength="254" placeholder="you@example.com" required>
+            <label for="topic">What’s this about?</label><select id="topic" name="topic" required><option value="" selected disabled>Choose a topic</option><option>General inquiry</option><option>Barangay services</option><option>Programs and projects</option><option>Suggestion</option><option>Other</option></select>
+            <label for="message">Your message</label><textarea id="message" name="message" rows="4" maxlength="3000" placeholder="Tell us how we can help..." required></textarea>
+            <div class="honeypot" aria-hidden="true"><label for="website">Leave this field empty</label><input id="website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+            <button class="button button-dark submit-button" type="submit"><span>Send your message</span><span aria-hidden="true">→</span></button>
+            <p class="form-privacy">By sending this message, you agree to our <a href="#privacy">privacy policy</a>. Please don’t include sensitive personal information.</p>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div class="footer-brand"><a class="brand" href="#home"><img src="assets/images/mark.svg" alt="" width="44" height="44"><span class="brand-copy"><strong>Barangay Riverside</strong><small>Municipality of Tambulig</small></span></a><p>Local information, public services, and community—together in one place.</p></div>
+      <div class="footer-column"><span>EXPLORE</span><a href="#about">About Riverside</a><a href="#officials">Barangay officials</a><a href="#programs">Programs &amp; projects</a><a href="#community">Community</a></div>
+      <div class="footer-column"><span>INFORMATION</span><a href="#updates">News &amp; announcements</a><a href="#calendar">Calendar of activities</a><a href="#documents">Documents &amp; reports</a><a href="#emergency">Emergency information</a></div>
+      <div class="footer-column"><span>GET IN TOUCH</span><a href="#services">Barangay services</a><a href="#location">Find us</a><a href="#contact">Contact the office</a><a href="#feedback">Feedback mechanism</a><a href="#contact">Official Facebook page</a></div>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="current-year">2026</span> Barangay Riverside · Tambulig, Zamboanga del Sur</span><div><a href="#privacy">Privacy</a><a href="#accessibility">Accessibility</a><a href="#sitemap">Sitemap</a></div><span class="footer-made">Made for community <b>✳</b></span></div>
+    <div class="footer-extra container"><div class="footer-policy" id="privacy"><strong>Privacy policy</strong><p>Messages submitted through this demo site are stored on the website server for barangay review. Please avoid sharing sensitive personal information. Contact the Barangay Hall to ask how your information is handled or to request assistance.</p></div><div class="footer-policy" id="accessibility"><strong>Accessibility statement</strong><p>This site includes keyboard-accessible navigation, semantic page sections, descriptive form labels, and responsive layouts. If you have difficulty accessing any content, please contact the Barangay Hall.</p></div><div class="footer-policy" id="sitemap"><strong>Sitemap</strong><p><a href="#about">About</a> · <a href="#officials">Officials</a> · <a href="#updates">News</a> · <a href="#calendar">Calendar</a> · <a href="#programs">Programs</a> · <a href="#documents">Documents</a> · <a href="#transparency">Transparency</a> · <a href="#emergency">Emergency</a> · <a href="#location">Map</a> · <a href="#contact">Contact &amp; feedback</a></p></div></div>
+  </footer>
+</body>
+</html>
